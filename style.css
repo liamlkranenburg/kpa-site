@@ -666,3 +666,11 @@ footer{background:var(--delft-deep);color:var(--wash);font-family:var(--sans);fo
 /* Calls board: at most about four quarters per row, so cards stay readable as calls accumulate */
 .calls-board{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));row-gap:6px}
 .cb-col:nth-child(4n){border-right:0}
+
+/* Numbers band: one number from every brief, three a row on desktop (phones keep two a row, set above) */
+@media (min-width:901px){
+  .nb-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nb-cell:nth-child(3n){border-right:0}
+  .nb-cell:nth-child(3n+1){padding-left:0}
+  .nb-cell:nth-child(-n+3){border-bottom:1px solid var(--line)}
+}
