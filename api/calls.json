@@ -222,5 +222,47 @@
   "status": "Open until March 2027",
   "outcome": null,
   "resolved_on": null
+ },
+ {
+  "id": "SD-1",
+  "brief": "Signal Decay",
+  "version": "1.5",
+  "made_on": "2026-12-01",
+  "call": "ISO-NE Hub average day-ahead LMP for 2026 exceeds average real-time LMP (SMD hourly, simple average)",
+  "band": "very likely",
+  "probability": 0.9,
+  "resolves_by": "2027-02-28",
+  "resolution_source": "ISO-NE SMD hourly 2026",
+  "status": "Open until February 2027",
+  "outcome": null,
+  "resolved_on": null
+ },
+ {
+  "id": "SD-2",
+  "brief": "Signal Decay",
+  "version": "1.5",
+  "made_on": "2026-12-01",
+  "call": "ISO-NE IMM reports virtual supply gross profit above $2.00/MWh for 2026",
+  "band": "likely",
+  "probability": 0.75,
+  "resolves_by": "2027-06-30",
+  "resolution_source": "ISO-NE IMM 2026 Annual Markets Report",
+  "status": "Open until June 2027",
+  "outcome": null,
+  "resolved_on": null
+ },
+ {
+  "id": "SD-3",
+  "brief": "Signal Decay",
+  "version": "1.5",
+  "made_on": "2026-12-01",
+  "call": "Cleared virtual supply in ISO-NE averages more than 1,054 MW per hour in 2026",
+  "band": "likely",
+  "probability": 0.65,
+  "resolves_by": "2027-06-30",
+  "resolution_source": "ISO-NE IMM 2026 Annual Markets Report",
+  "status": "Open until June 2027",
+  "outcome": null,
+  "resolved_on": null
  }
 ]

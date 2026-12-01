@@ -1,0 +1,14 @@
+# ISO-NE Hub, by year: days with 24 complete hours; mean DA LMP; mean spread (RT-DA, $/MWh); sd; kurtosis; share of absolute spread in top 1% of hours; sd of 24-hour mean-spread profile; correlation of profile with prior year; P&L/MWh of hindsight rule (same-year profile), last-year rule (prior year's profile excluding its last day), and lag-1 30-day rule. 2026 = Jan-Oct. Source: KPA analysis of ISO-NE SMD hourly data. Kranenburg Power Advisors, Signal Decay v1.0
+year,days,da_lmp,mean_spread,sd_spread,kurtosis,top1pct_abs_share,profile_sd,profile_corr_prev,pnl_hindsight,pnl_last_year,pnl_roll30_lag1
+2015,365,41.9,-0.9,27.3,267,0.149,2.3,,2.07,,1.34
+2016,366,29.78,-0.84,28.7,1140,0.177,1.6,0.68,1.54,0.8,1.15
+2017,365,33.36,0.58,20.2,163,0.132,0.99,0.56,0.87,-0.13,1.37
+2018,365,44.13,-0.59,36.3,2283,0.144,1.42,0.62,1.23,0.46,0.94
+2019,365,31.22,-0.55,12.3,17,0.09,0.73,0.36,0.72,0.19,0.75
+2020,366,23.31,0.06,10.1,57,0.117,0.76,0.14,0.56,0.24,0.5
+2021,365,45.92,-1.08,16.6,29,0.103,1.3,-0.09,1.37,-0.05,0.62
+2022,365,85.56,-0.64,40.5,644,0.12,3.36,0.71,2.92,1.77,3.1
+2023,365,36.82,-1.12,23.7,438,0.146,0.88,-0.19,1.17,-0.12,1.21
+2024,365,41.52,-1.98,32.0,1640,0.172,1.44,0.61,2.07,1.85,1.08
+2025,364,67.91,-1.98,31.6,108,0.112,2.1,0.68,2.18,2.05,0.44
+2026,303,69.32,-3.45,42.2,59,0.162,3.42,0.62,3.65,2.94,3.64

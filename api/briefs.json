@@ -1,5 +1,17 @@
 [
  {
+  "no": 6,
+  "title": "Signal Decay",
+  "subtitle": "Power-market edges fade before the public can use them; the lasting ones stay private",
+  "date": "2026-12-01",
+  "version": "1.5",
+  "pages": 9,
+  "url": "https://kpa.energy/briefs/signal-decay/",
+  "pdf": "https://kpa.energy/briefs/signal-decay/signal-decay.pdf",
+  "data": "https://kpa.energy/briefs/signal-decay/signal-decay-data.zip",
+  "earlier_versions": []
+ },
+ {
   "no": 5,
   "title": "Rate Limiter",
   "subtitle": "AI demand is lifting utility spending, but regulators decide who earns on it",

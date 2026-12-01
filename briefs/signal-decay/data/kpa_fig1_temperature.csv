@@ -1,0 +1,25 @@
+# Figure 1: mean absolute RT-DA spread ($/MWh) at the ISO-NE Hub by load-weighted New England dry-bulb temperature (5 F bins, lower edge), 1 Jan 2015 - 31 Oct 2026. Source: KPA analysis of ISO-NE SMD hourly data. Kranenburg Power Advisors, Signal Decay v1.0
+temp_bin_f,hours,mean_abs_spread
+-15,2,8.75
+-10,20,38.22
+-5,58,25.86
+0,220,29.71
+5,527,41.81
+10,1000,37.18
+15,2007,27.35
+20,3305,21.07
+25,5590,19.13
+30,8351,14.08
+35,9565,11.06
+40,8348,8.68
+45,8442,7.77
+50,8368,7.44
+55,8465,6.64
+60,8759,6.78
+65,10169,7.02
+70,9209,8.64
+75,6130,12.04
+80,3414,18.62
+85,1379,40.57
+90,311,86.0
+95,17,256.99

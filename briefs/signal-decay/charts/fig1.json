@@ -1,0 +1,154 @@
+{
+ "type": "bar",
+ "figure": "Figure 1",
+ "data": "kpa_fig1_temperature.csv",
+ "title": "The spread between day-ahead and real-time prices widens in extreme weather",
+ "subtitle": "Mean absolute spread between real-time and day-ahead price at the ISO-NE Hub, $ per MWh, by New England temperature, January 2015–October 2026; dashed line: mild weather, 55–70°F, $6.8",
+ "units": "$/MWh",
+ "aspect": 2.4,
+ "aspectNarrow": 1.0,
+ "barWidth": 0.78,
+ "categories": [
+  "0°",
+  "",
+  "10°",
+  "",
+  "20°",
+  "",
+  "30°",
+  "",
+  "40°",
+  "",
+  "50°",
+  "",
+  "60°",
+  "",
+  "70°",
+  "",
+  "80°",
+  "",
+  "90°"
+ ],
+ "categoryName": "Temperature",
+ "categoryNotes": [
+  "0–5°F (220 hours)",
+  "5–10°F (527 hours)",
+  "10–15°F (1,000 hours)",
+  "15–20°F (2,007 hours)",
+  "20–25°F (3,305 hours)",
+  "25–30°F (5,590 hours)",
+  "30–35°F (8,351 hours)",
+  "35–40°F (9,565 hours)",
+  "40–45°F (8,348 hours)",
+  "45–50°F (8,442 hours)",
+  "50–55°F (8,368 hours)",
+  "55–60°F (8,465 hours)",
+  "60–65°F (8,759 hours)",
+  "65–70°F (10,169 hours)",
+  "70–75°F (9,209 hours)",
+  "75–80°F (6,130 hours)",
+  "80–85°F (3,414 hours)",
+  "85–90°F (1,379 hours)",
+  "90–95°F (311 hours)"
+ ],
+ "y": {
+  "min": 0,
+  "max": 92,
+  "ticks": [
+   0,
+   25,
+   50,
+   75
+  ],
+  "title": "$/MWh"
+ },
+ "series": [
+  {
+   "name": "Mean absolute spread",
+   "color": "mid",
+   "values": [
+    29.71,
+    41.81,
+    37.18,
+    27.35,
+    21.07,
+    19.13,
+    14.08,
+    11.06,
+    8.68,
+    7.77,
+    7.44,
+    6.64,
+    6.78,
+    7.02,
+    8.64,
+    12.04,
+    18.62,
+    40.57,
+    86.0
+   ],
+   "colors": [
+    "copper",
+    "copper",
+    "copper",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "mid",
+    "copper",
+    "copper"
+   ],
+   "fmt": {
+    "decimals": 1,
+    "prefix": "$"
+   },
+   "labelFmt": {
+    "decimals": 0
+   }
+  }
+ ],
+ "labelOnly": [
+  0,
+  1,
+  2,
+  17,
+  18
+ ],
+ "refs": [
+  {
+   "value": 6.83,
+   "color": "delft",
+   "dash": "7 4"
+  }
+ ],
+ "notes": [
+  {
+   "i": 8,
+   "v": 17,
+   "dx": -10,
+   "anchor": "start",
+   "text": "Dashed line: mild weather, 55–70°F, $6.8",
+   "color": "delft",
+   "size": 12,
+   "narrow": {
+    "i": 3,
+    "v": 47,
+    "text": "Dashed line: mild weather, $6.8",
+    "size": 11
+   }
+  }
+ ],
+ "derived": "ref = hours-weighted mean of the 55, 60 and 65°F bins (analysis.py calm_mean); copper = bins below 15°F or at 85°F and above",
+ "omitted": "Bins with fewer than 200 hours (below 0°F and 95°F and above) are left out, as in the printed figure; they remain in the CSV",
+ "source": "Source: KPA analysis of ISO New England data."
+}

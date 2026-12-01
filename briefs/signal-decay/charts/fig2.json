@@ -1,0 +1,103 @@
+{
+ "type": "bar",
+ "figure": "Figure 2",
+ "data": "kpa_fig2_lookback.csv",
+ "title": "Most of a one-day pattern’s value is gone before traders can use it",
+ "subtitle": "Earnings of a rule that follows the recent pattern of the real-time-minus-day-ahead spread at the ISO-NE Hub, by length of pattern, $ per MWh, January 2016–October 2026; dashed line: uplift charges on virtual trades in 2025, $0.59",
+ "units": "$/MWh",
+ "aspect": 2.0,
+ "aspectNarrow": 1.0,
+ "categories": [
+  "1 day",
+  "3 days",
+  "7 days",
+  "14 days",
+  "30 days",
+  "90 days",
+  "182 days",
+  "365 days"
+ ],
+ "categoryName": "Length of the pattern the rule follows",
+ "y": {
+  "min": 0,
+  "max": 2.8,
+  "ticks": [
+   0,
+   1,
+   2
+  ],
+  "title": "$/MWh"
+ },
+ "series": [
+  {
+   "name": "Pattern ends yesterday (not usable in time)",
+   "color": "mid",
+   "values": [
+    2.349,
+    1.447,
+    1.167,
+    1.427,
+    1.311,
+    1.024,
+    0.691,
+    0.88
+   ],
+   "fmt": {
+    "decimals": 2,
+    "prefix": "$"
+   },
+   "labelFmt": {
+    "decimals": 2
+   }
+  },
+  {
+   "name": "Pattern ends two days before (usable)",
+   "color": "copper",
+   "values": [
+    0.38,
+    0.246,
+    0.525,
+    0.95,
+    0.961,
+    0.868,
+    0.587,
+    0.787
+   ],
+   "fmt": {
+    "decimals": 2,
+    "prefix": "$"
+   },
+   "labelFmt": {
+    "decimals": 2
+   }
+  }
+ ],
+ "refs": [
+  {
+   "value": 0.59,
+   "color": "delft",
+   "dash": "7 4"
+  }
+ ],
+ "notes": [
+  {
+   "i": 7,
+   "v": 2.45,
+   "dx": 30,
+   "anchor": "end",
+   "text": "Dashed line: uplift charges on virtual trades in 2025, $0.59",
+   "color": "delft",
+   "size": 12,
+   "narrow": {
+    "i": 2,
+    "v": 2.35,
+    "dx": -20,
+    "anchor": "start",
+    "text": "Dashed line: uplift charges, $0.59",
+    "size": 11
+   }
+  }
+ ],
+ "refSource": "0.59 = ISO-NE IMM 2025 Annual Markets Report uplift charge rate for virtual transactions (brief footnote 6)",
+ "source": "Source: KPA analysis of ISO New England data."
+}

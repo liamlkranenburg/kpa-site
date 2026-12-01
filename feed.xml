@@ -8,6 +8,13 @@
   <description>Short decision briefs on energy and markets by Liam Kranenburg.</description>
   <language>en-us</language>
   <item>
+    <title>Signal Decay</title>
+    <link>https://kpa.energy/briefs/signal-decay/</link>
+    <guid>https://kpa.energy/briefs/signal-decay/</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Power-market edges fade before the public can use them; the lasting ones stay private</description>
+  </item>
+  <item>
     <title>Rate Limiter</title>
     <link>https://kpa.energy/briefs/rate-limiter/</link>
     <guid>https://kpa.energy/briefs/rate-limiter/</guid>

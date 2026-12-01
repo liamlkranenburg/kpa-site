@@ -4,18 +4,7 @@ PRODID:-//Kranenburg Power Advisors//kpa.energy//EN
 X-WR-CALNAME:KPA key dates
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:kpa-20261130-0@kpa.energy
-DTSTAMP:20261029T000000Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:Stanton 1 emergency order expires
-DESCRIPTION:DOE Order 202-26-42 keeps Orlando's Stanton Unit 1 available th
- rough 30 November\; no renewal had been posted by 25 November. Stanton 1 r
- an at 43% in January–August 2026 under orders. https://kpa.energy/findin
- gs/#ordered-vs-kept-22
-URL:https://kpa.energy/findings/#ordered-vs-kept-22
-END:VEVENT
-BEGIN:VEVENT
-UID:kpa-20261201-1@kpa.energy
+UID:kpa-20261201-0@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261201
 SUMMARY:Winter 2026–27 begins\, the season KPA's calls test
@@ -26,7 +15,7 @@ DESCRIPTION:KPA call CS-1: across ERCOT's 10 highest net-load hours\, Decem
 URL:https://kpa.energy/findings/#fern-ten-hours-7
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261203-2@kpa.energy
+UID:kpa-20261203-1@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:GE Vernova CEO at Goldman Sachs conference
@@ -36,7 +25,7 @@ DESCRIPTION:First public remarks since the third-quarter release\, when gas
 URL:https://kpa.energy/findings/#gev-book-122
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261209-3@kpa.energy
+UID:kpa-20261209-2@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:PJM 2029/30 capacity auction opens
@@ -46,7 +35,7 @@ DESCRIPTION:Bidding runs 9–15 December under a $337.83/MW-day cap and $18
 URL:https://kpa.energy/findings/#pjm-price
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261211-4@kpa.energy
+UID:kpa-20261211-3@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Centralia 2 emergency order expires
@@ -56,7 +45,7 @@ DESCRIPTION:DOE Order 202-26-44 keeps TransAlta's Centralia Unit 2 availabl
 URL:https://kpa.energy/findings/#ordered-vs-kept-22
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261218-5@kpa.energy
+UID:kpa-20261218-4@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Schahfer and Culley emergency orders expire
@@ -67,7 +56,7 @@ DESCRIPTION:DOE Orders 202-26-46 and 202-26-47 hold 812 MW in Indiana throu
 URL:https://kpa.energy/findings/#retired-2025-2-7
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261222-6@kpa.energy
+UID:kpa-20261222-5@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:PJM 2029/30 auction results
@@ -77,7 +66,7 @@ DESCRIPTION:PJM posts results for the auction that closes 15 December. A cl
 URL:https://kpa.energy/findings/#pjm-price
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261223-7@kpa.energy
+UID:kpa-20261223-6@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261223
 SUMMARY:EIA Form 860M for November 2026
@@ -88,7 +77,7 @@ DESCRIPTION:The first inventory after Campbell's planned November retiremen
 URL:https://kpa.energy/findings/#retired-2025-2-7
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261225-8@kpa.energy
+UID:kpa-20261225-7@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261225
 SUMMARY:Craig 1 emergency order expires
@@ -98,7 +87,7 @@ DESCRIPTION:DOE Order 202-26-49 keeps Tri-State's 427 MW Craig Unit 1 avail
 URL:https://kpa.energy/findings/#ordered-vs-kept-22
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261231-9@kpa.energy
+UID:kpa-20261231-8@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Arizona commission's deadline to vote on the APS rate case
@@ -108,7 +97,7 @@ DESCRIPTION:APS's allowed return is 9.55%\; commission staff recommend 9.55
 URL:https://kpa.energy/findings/#pinnacle-capital-minus-4
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20261231-10@kpa.energy
+UID:kpa-20261231-9@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:KPA call LB-1 resolves
@@ -117,7 +106,7 @@ DESCRIPTION:PJM's 2029/30 capacity auction clears at its price cap https://
 URL:https://kpa.energy/calls/#lb-1
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20270127-11@kpa.energy
+UID:kpa-20270127-10@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:GE Vernova fourth-quarter results
@@ -127,7 +116,7 @@ DESCRIPTION:Settles KPA call SM-1: at least 130 GW of gas orders and reserv
 URL:https://kpa.energy/findings/#gev-book-122
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20270131-12@kpa.energy
+UID:kpa-20270131-11@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:KPA call SM-1 resolves
@@ -136,7 +125,7 @@ DESCRIPTION:GE Vernova reports at least 130 GW of gas equipment backlog plu
 URL:https://kpa.energy/calls/#sm-1
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20270212-13@kpa.energy
+UID:kpa-20270212-12@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20270212
 SUMMARY:Campbell's seventh emergency order expires
@@ -146,7 +135,7 @@ DESCRIPTION:DOE Order 202-26-51 keeps J.H. Campbell available through 12 Fe
 URL:https://kpa.energy/findings/#campbell-460
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20270228-14@kpa.energy
+UID:kpa-20270228-13@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:KPA call BF-1 resolves
@@ -155,7 +144,7 @@ DESCRIPTION:Less than 1.5 GW of US coal capacity retires in calendar 2026\,
 URL:https://kpa.energy/calls/#bf-1
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20270228-15@kpa.energy
+UID:kpa-20270228-14@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:KPA call RL-1 resolves
@@ -163,6 +152,15 @@ DESCRIPTION:Average ROE granted in all US electric rate cases decided in 20
  26\, including limited-issue rider cases\, is below 2025's 9.84% in RRA's 
  first-reported full-year figure https://kpa.energy/calls/#rl-1
 URL:https://kpa.energy/calls/#rl-1
+END:VEVENT
+BEGIN:VEVENT
+UID:kpa-20270228-15@kpa.energy
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:KPA call SD-1 resolves
+DESCRIPTION:ISO-NE Hub average day-ahead LMP for 2026 exceeds average real-
+ time LMP (SMD hourly\, simple average) https://kpa.energy/calls/#sd-1
+URL:https://kpa.energy/calls/#sd-1
 END:VEVENT
 BEGIN:VEVENT
 UID:kpa-20270331-16@kpa.energy
@@ -233,7 +231,25 @@ DESCRIPTION:J.H. Campbell is still listed as operating in EIA's inventory f
 URL:https://kpa.energy/calls/#bf-3
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20271130-23@kpa.energy
+UID:kpa-20270630-23@kpa.energy
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:KPA call SD-2 resolves
+DESCRIPTION:ISO-NE IMM reports virtual supply gross profit above $2.00/MWh 
+ for 2026 https://kpa.energy/calls/#sd-2
+URL:https://kpa.energy/calls/#sd-2
+END:VEVENT
+BEGIN:VEVENT
+UID:kpa-20270630-24@kpa.energy
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:KPA call SD-3 resolves
+DESCRIPTION:Cleared virtual supply in ISO-NE averages more than 1\,054 MW p
+ er hour in 2026 https://kpa.energy/calls/#sd-3
+URL:https://kpa.energy/calls/#sd-3
+END:VEVENT
+BEGIN:VEVENT
+UID:kpa-20271130-25@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20271130
 SUMMARY:KPA call CS-3 resolves
@@ -242,7 +258,7 @@ DESCRIPTION:US battery capacity in operation reaches at least 70 GW in EIA
 URL:https://kpa.energy/calls/#cs-3
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20271231-24@kpa.energy
+UID:kpa-20271231-26@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:KPA call LB-3 resolves
@@ -251,7 +267,7 @@ DESCRIPTION:Less than 10% of the Texas large-load queue is approved to ener
 URL:https://kpa.energy/calls/#lb-3
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20280131-25@kpa.energy
+UID:kpa-20280131-27@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20280131
 SUMMARY:KPA call SM-3 resolves
@@ -260,7 +276,7 @@ DESCRIPTION:GE Vernova's gas slot reservations not yet in backlog are below
 URL:https://kpa.energy/calls/#sm-3
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20280229-26@kpa.energy
+UID:kpa-20280229-28@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20280229
 SUMMARY:KPA call BF-2 resolves
@@ -270,7 +286,7 @@ DESCRIPTION:At least half of the 6.2 GW of coal EIA lists (Sep 2026) to ret
 URL:https://kpa.energy/calls/#bf-2
 END:VEVENT
 BEGIN:VEVENT
-UID:kpa-20280229-27@kpa.energy
+UID:kpa-20280229-29@kpa.energy
 DTSTAMP:20261029T000000Z
 DTSTART;VALUE=DATE:20280229
 SUMMARY:KPA call SM-2b resolves
