@@ -247,7 +247,7 @@
   "headline": "At the peaks of winter 2025–26, California's battery fleet could have cut peak net load by at most 43% of its rating, against 72% at summer 2025's peak.",
   "text": "KPA tested how far each of the six largest battery fleets, as they stood in October 2026, could have pushed down each season's peak net load. California's could have cut the winter peak by 43% of its rating and the summer one by 72%; the four large Southwest utilities' fleets, by 47% and 76%. NERC counts batteries in both regions at 85%.",
   "theme": "Regions",
-  "page": 6,
+  "page": 7,
   "source": "KPA's own calculation from EIA-930 hourly data and EIA Form 860M (October 2026), compared with NERC's assessment-area counts. The method follows Denholm and others (NREL, 2020) and Mills and Rodriguez (LBNL, 2020), and the modelled ELCC studies by Astrapé for ERCOT and E3 for the Desert Southwest are credited; the regional winter and summer limits were not found in KPA's prior-publication search.",
   "url": "https://kpa.energy/findings/#west-winter-limit-43"
  },
@@ -451,7 +451,7 @@
   "headline": "In January, when the grid was tightest, most of the plants held as insurance did not run hard.",
   "text": "The units under orders in January, Stanton aside, ran at 32% of capacity that month, and Centralia and Craig produced nothing; Craig was under repair until 20 January. The owner-kept units ran at 44%. Campbell was the exception: it ran at 59% for the month, slightly above the fleet's 58%, and DOE says it ran above 650 MW every day during Winter Storm Fern.",
   "theme": "Output",
-  "page": 7,
+  "page": 8,
   "source": "KPA's own calculation from EIA-923 generator data for January 2026; Campbell's Winter Storm Fern output is DOE's own figure (6 February 2026). Argus (30 March 2026) reported January output at Centralia and Craig earlier and is credited.",
   "url": "https://kpa.energy/findings/#january-32"
  },
@@ -523,7 +523,7 @@
   "headline": "Planned US gas capacity rose 3.5 times in two years while the share under construction fell.",
   "text": "Planned gas rose from 20.6 GW in September 2024 to 71.1 GW in September 2026 in EIA's inventory. Capacity under construction rose only from 5.4 GW to 13.1 GW, so its share fell from 26% to 18%.",
   "theme": "Plans",
-  "page": 5,
+  "page": 6,
   "source": "KPA's own analysis of EIA Form 860M; the under-construction share is KPA's own. EDF and Atlas Public Policy (13 October 2026) and Frontier (23 September 2026) reported similar rises and are credited.",
   "url": "https://kpa.energy/findings/#planned-gas-3-5x"
  },
@@ -535,7 +535,7 @@
   "headline": "At 2025 costs, the planned combined-cycle fleet would cost at least $31 billion more than at 2023 costs.",
   "text": "KPA applied BloombergNEF's cost rise (from under $1,500 to $2,157 per kW) to the 47 GW of combined-cycle capacity in EIA's planned list. That is slightly more than major US utilities spent on transmission in all of 2023, though the premium would be paid over several years of construction.",
   "theme": "Prices",
-  "page": 9,
+  "page": 10,
   "source": "KPA's own calculation from BloombergNEF and EIA data. A lower bound, because BloombergNEF puts 2023 costs under $1,500/kW.",
   "url": "https://kpa.energy/findings/#cc-premium-31bn"
  },
@@ -559,7 +559,7 @@
   "headline": "GE's signings fell toward its shipments in the third quarter.",
   "text": "In the second quarter, GE signed 6.7 GW of new gas contracts for each gigawatt it shipped; in the third, 2.2, partly because shipments rose from 3 GW to 5 GW. A falling ratio can mean buyers are running out of near-term slots to reserve, or the rush to reserve is cooling.",
   "theme": "Demand",
-  "page": 8,
+  "page": 9,
   "source": "KPA's own calculation from GE Vernova quarterly releases. The fall in reservations, from 63 GW to 58 GW, is GE's own disclosure.",
   "url": "https://kpa.energy/findings/#signed-to-shipped-ratio"
  },
@@ -595,7 +595,7 @@
   "headline": "One data center campus, Project Matador in Texas, is about 18% of all US gas planned for 2027–30.",
   "text": "Of the 37.4 GW EIA lists as not yet seeking approval, 19.5 GW, or 52%, would serve a named data center campus. Only Matador's first phases, about 1 GW, are under construction; the other 10.2 GW has no signed buyer.",
   "theme": "Demand",
-  "page": 6,
+  "page": 7,
   "source": "KPA's own analysis from its plant-by-plant check of EIA Form 860M. Global Energy Monitor has tracked gas proposals tied to data centers and is credited.",
   "url": "https://kpa.energy/findings/#matador-11-3"
  },

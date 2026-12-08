@@ -16,24 +16,35 @@
   "title": "Rate Limiter",
   "subtitle": "AI demand is lifting utility spending, but regulators decide who earns on it",
   "date": "2026-11-25",
-  "version": "1.1",
+  "version": "1.2",
   "pages": 9,
   "url": "https://kpa.energy/briefs/rate-limiter/",
   "pdf": "https://kpa.energy/briefs/rate-limiter/rate-limiter.pdf",
   "data": "https://kpa.energy/briefs/rate-limiter/rate-limiter-data.zip",
-  "earlier_versions": []
+  "earlier_versions": [
+   {
+    "version": "1.1",
+    "date": "2026-11-25",
+    "pdf": "https://kpa.energy/briefs/rate-limiter/rate-limiter-v1.1.pdf"
+   }
+  ]
  },
  {
   "no": 4,
   "title": "Cold Storage",
   "subtitle": "Batteries now lead winter capacity additions, but long winter peaks outlast them",
   "date": "2026-11-25",
-  "version": "1.1",
+  "version": "1.2",
   "pages": 9,
   "url": "https://kpa.energy/briefs/cold-storage/",
   "pdf": "https://kpa.energy/briefs/cold-storage/cold-storage.pdf",
   "data": "https://kpa.energy/briefs/cold-storage/cold-storage-data.zip",
   "earlier_versions": [
+   {
+    "version": "1.1",
+    "date": "2026-11-25",
+    "pdf": "https://kpa.energy/briefs/cold-storage/cold-storage-v1.1.pdf"
+   },
    {
     "version": "1.0",
     "date": "2026-11-25",
@@ -44,26 +55,37 @@
  {
   "no": 3,
   "title": "Banked Fires",
-  "subtitle": "US coal retirements have stalled, and plants owners keep run harder than those held by order",
+  "subtitle": "US coal retirements have stalled, and plants kept by their owners run harder than those held by order",
   "date": "2026-11-10",
-  "version": "1.0",
+  "version": "1.1",
   "pages": 10,
   "url": "https://kpa.energy/briefs/banked-fires/",
   "pdf": "https://kpa.energy/briefs/banked-fires/banked-fires.pdf",
   "data": "https://kpa.energy/briefs/banked-fires/banked-fires-data.zip",
-  "earlier_versions": []
+  "earlier_versions": [
+   {
+    "version": "1.0",
+    "date": "2026-11-10",
+    "pdf": "https://kpa.energy/briefs/banked-fires/banked-fires-v1.0.pdf"
+   }
+  ]
  },
  {
   "no": 2,
   "title": "Slot Machine",
   "subtitle": "Gas turbine reservations, a paper shortage, and who holds the risk",
   "date": "2026-10-29",
-  "version": "1.1",
-  "pages": 11,
+  "version": "1.2",
+  "pages": 12,
   "url": "https://kpa.energy/briefs/slot-machine/",
   "pdf": "https://kpa.energy/briefs/slot-machine/slot-machine.pdf",
   "data": "https://kpa.energy/briefs/slot-machine/slot-machine-data.zip",
   "earlier_versions": [
+   {
+    "version": "1.1",
+    "date": "2026-10-29",
+    "pdf": "https://kpa.energy/briefs/slot-machine/slot-machine-v1.1.pdf"
+   },
    {
     "version": "1.0",
     "date": "2026-10-29",
@@ -76,12 +98,17 @@
   "title": "Load Bearing",
   "subtitle": "AI data centers, the end of flat demand, and the remaking of the utility planning order",
   "date": "2026-10-26",
-  "version": "1.1",
+  "version": "1.2",
   "pages": 10,
   "url": "https://kpa.energy/briefs/load-bearing/",
   "pdf": "https://kpa.energy/briefs/load-bearing/load-bearing.pdf",
   "data": "https://kpa.energy/briefs/load-bearing/load-bearing-data.zip",
   "earlier_versions": [
+   {
+    "version": "1.1",
+    "date": "2026-10-27",
+    "pdf": "https://kpa.energy/briefs/load-bearing/load-bearing-v1.1.pdf"
+   },
    {
     "version": "1.0",
     "date": "2026-10-26",
